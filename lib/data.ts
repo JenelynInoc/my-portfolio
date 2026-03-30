@@ -99,14 +99,14 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
-    id: "ecommerce-platform",
-    title: "E-Commerce Platform",
+    id: "sjf-scheduling-algorithm",
+    title: "SJF Scheduling Algorithm",
     description:
-      "A full-featured online shopping platform with product listings, cart management, and secure checkout. Built with modern design patterns and responsive layouts.",
-    image: "/projects/ecommerce.jpg",
+      "A CPU scheduling algorithm that selects the process with the shortest burst time to execute next. It is a non-preemptive algorithm that can be implemented using a priority queue.",
+    image: "/scheduling.jpg",
     category: "Web Apps",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Stripe"],
-    url: "#",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "React.js"],
+    url: "https://cpu-scheduling-plum.vercel.app/",
     featured: true,
   },
   {
@@ -114,99 +114,26 @@ export const projects: Project[] = [
     title: "Creative Portfolio",
     description:
       "A sleek and modern portfolio website for a graphic designer featuring smooth animations, a project gallery, and contact integration.",
-    image: "/projects/portfolio.jpg",
+    image: "/portfolio.jpg",
     category: "Websites",
-    technologies: ["React", "Framer Motion", "CSS Modules"],
-    url: "#",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "React.js"],
+    url: "https://inoc-jenelyn.vercel.app/",
     featured: true,
   },
   {
-    id: "task-manager",
-    title: "Task Manager App",
+    id: "bisakol-shop",
+    title: "Bisakol Shop",
     description:
-      "A productivity web application that helps teams organize tasks, set deadlines, and track progress with an intuitive drag-and-drop interface.",
-    image: "/projects/taskmanager.jpg",
+      "An e-commerce platform that helps small businesses sell their products online. It is a full-featured online shopping platform with product listings, cart management, and secure checkout. Built with modern design patterns and responsive layouts.",
+    image: "/bisakol.jpg",
     category: "Web Apps",
     technologies: ["Next.js", "Prisma", "PostgreSQL", "Tailwind CSS"],
-    url: "#",
+    url: "https://bisakolshop.vercel.app/",
     featured: true,
-  },
-  {
-    id: "restaurant-site",
-    title: "Restaurant Landing Page",
-    description:
-      "An elegant restaurant website with online menu, reservation system, and location details. Designed to attract and convert visitors into diners.",
-    image: "/projects/restaurant.jpg",
-    category: "Websites",
-    technologies: ["HTML", "CSS", "JavaScript"],
-    url: "#",
-    featured: false,
-  },
-  {
-    id: "blog-platform",
-    title: "Blog Platform",
-    description:
-      "A content management platform for bloggers with markdown editing, category management, and SEO-friendly URLs.",
-    image: "/projects/blog.jpg",
-    category: "Web Apps",
-    technologies: ["Next.js", "MDX", "Tailwind CSS"],
-    url: "#",
-    featured: false,
-  },
-  {
-    id: "fitness-tracker",
-    title: "Fitness Tracker Dashboard",
-    description:
-      "A health and fitness dashboard that visualizes workout data, tracks nutrition goals, and provides personalized recommendations.",
-    image: "/projects/fitness.jpg",
-    category: "Web Apps",
-    technologies: ["React", "Chart.js", "Node.js", "MongoDB"],
-    url: "#",
-    featured: false,
   },
 ];
 
-// ─── Blog Posts ──────────────────────────────────────────────────────────────
-
 export const blogPosts: BlogPost[] = [
-  {
-    slug: "getting-started-with-nextjs",
-    title: "Getting Started with Next.js 15",
-    excerpt:
-      "Learn the fundamentals of Next.js and how to build modern, server-rendered React applications with the App Router.",
-    content: `Next.js has revolutionized the way we build React applications. With the introduction of the App Router, server components, and streaming, building performant web apps has never been easier.
-
-## Why Next.js?
-
-Next.js provides a robust framework for building production-ready React applications. It offers:
-
-- **Server-Side Rendering (SSR)** for better SEO and initial load performance
-- **Static Site Generation (SSG)** for blazing-fast static pages
-- **API Routes** for building full-stack applications
-- **File-based Routing** using the App Router for intuitive page creation
-
-## Getting Started
-
-To create a new Next.js project, run:
-
-\`\`\`bash
-npx create-next-app@latest my-app
-\`\`\`
-
-This sets up a fully configured project with TypeScript, ESLint, and Tailwind CSS out of the box.
-
-## Server Components
-
-One of the most powerful features of Next.js is React Server Components. By default, all components in the App Router are server components, which means they render on the server and send only the HTML to the client.
-
-## Conclusion
-
-Next.js continues to push the boundaries of web development. Whether you're building a personal blog or an enterprise application, it provides the tools and patterns to do it efficiently.`,
-    category: "Tech",
-    date: "2025-03-15",
-    readTime: "5 min read",
-    image: "/blog/nextjs.jpg",
-  },
   {
     slug: "mastering-tailwind-css",
     title: "Mastering Tailwind CSS for Modern UIs",
