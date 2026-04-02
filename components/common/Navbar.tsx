@@ -10,8 +10,8 @@ import { ThemeToggle } from "@/components/common/ThemeToggle"
 const navLinks = [
   { href: "/", label: "HOME" },
   { href: "/about", label: "ABOUT ME" },
-  { href: "/projects", label: "PORTFOLIO" },
-  { href: "/blog", label: "PROJECT" },
+  { href: "/projects", label: "PROJECTS" },
+  { href: "/blog", label: "BLOG" },
 ]
 
 export function Navbar() {
