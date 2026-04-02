@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Image from "next/image"
 import { Search } from "lucide-react"
 import { Input } from "@/components/ui/input"
 import { Badge } from "@/components/ui/badge"
@@ -75,33 +76,43 @@ export function ProjectSearch() {
 
 function ProjectCard({ project }: { project: Project }) {
   return (
-    <Card className="group overflow-hidden border-border/50 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-      {/* Image placeholder */}
-      <div className="aspect-video bg-gradient-to-br from-muted to-muted/50 p-6">
-        <div className="flex h-full items-center justify-center text-3xl font-bold text-muted-foreground/30">
-          {project.title.charAt(0)}
+    <a
+      href={project.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="block"
+    >
+      <Card className="group overflow-hidden border-border/50 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
+        {/* Project image */}
+        <div className="relative aspect-video overflow-hidden bg-muted">
+          <Image
+            src={project.image}
+            alt={project.title}
+            fill
+            className="object-cover transition-transform duration-300 group-hover:scale-105"
+          />
         </div>
-      </div>
-      <CardContent className="p-5">
-        <div className="mb-2 flex items-center justify-between">
-          <h3 className="text-lg font-semibold group-hover:text-primary transition-colors">
-            {project.title}
-          </h3>
-          <Badge variant="outline" className="text-[10px]">
-            {project.category}
-          </Badge>
-        </div>
-        <p className="mb-4 line-clamp-3 text-sm text-muted-foreground">
-          {project.description}
-        </p>
-        <div className="flex flex-wrap gap-1.5">
-          {project.technologies.map((tech) => (
-            <Badge key={tech} variant="secondary" className="text-xs">
-              {tech}
+        <CardContent className="p-5">
+          <div className="mb-2 flex items-center justify-between">
+            <h3 className="text-lg font-semibold transition-colors group-hover:text-primary">
+              {project.title}
+            </h3>
+            <Badge variant="outline" className="text-[10px]">
+              {project.category}
             </Badge>
-          ))}
-        </div>
-      </CardContent>
-    </Card>
+          </div>
+          <p className="mb-4 line-clamp-3 text-sm text-muted-foreground">
+            {project.description}
+          </p>
+          <div className="flex flex-wrap gap-1.5">
+            {project.technologies.map((tech) => (
+              <Badge key={tech} variant="secondary" className="text-xs">
+                {tech}
+              </Badge>
+            ))}
+          </div>
+        </CardContent>
+      </Card>
+    </a>
   )
 }

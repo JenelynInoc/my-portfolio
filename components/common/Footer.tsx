@@ -24,25 +24,6 @@ const connectLinks = [
 export function Footer() {
   return (
     <footer className="border-t border-border bg-background">
-      {/* CTA Banner */}
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <div className="rounded-2xl bg-gradient-to-br from-neutral-900 to-neutral-800 px-8 py-14 text-center dark:from-neutral-800 dark:to-neutral-900">
-          <h2 className="mb-4 text-2xl font-bold text-white sm:text-3xl">
-            Need help building something?
-          </h2>
-          <p className="mx-auto mb-8 max-w-xl text-sm text-neutral-400 sm:text-base">
-            Whether you&apos;re searching for a dedicated partner to develop your
-            project or simply need expert support, I&apos;m here to help.
-          </p>
-          <Link
-            href="/contact"
-            className="inline-flex items-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-neutral-900 transition-transform hover:scale-105"
-          >
-            Get in Touch
-          </Link>
-        </div>
-      </div>
-
       {/* Footer columns */}
       <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-4 pb-8 sm:px-6 md:grid-cols-4">
         {/* Brand */}

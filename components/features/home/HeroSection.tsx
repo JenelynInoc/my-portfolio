@@ -34,7 +34,8 @@ export function HeroSection() {
 
             {/* Download CV link */}
             <a
-              href="#"
+              href="/jenelynresume.docx"
+              download
               className="group inline-flex items-center gap-2 text-[11px] font-medium tracking-[0.15em] text-muted-foreground transition-colors hover:text-foreground"
             >
               <span className="flex h-6 w-6 items-center justify-center rounded-full border border-muted-foreground/40 transition-colors group-hover:border-foreground">
